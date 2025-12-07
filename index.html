@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipe Collection - Homepage</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Site Header Section -->
+    <header>
+        <h1>Recipe Collection</h1>
+        <!-- In index.html -->
+        <nav>
+            <ul>
+        <!-- Link to self -->
+        <li><a href="index.html">Home</a></li>
+
+        <!-- Link into 'pages' folder for specific category pages -->
+        <li><a href="pages/appetizers.html">Appetizers</a></li>
+        <li><a href="pages/main-courses.html">Main Courses</a></li>
+        <li><a href="pages/desserts.html">Desserts</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content Area for the Homepage -->
+    <main>
+        <!-- Section for introductory text -->
+        <section class="intro">
+            <h2>Welcome to Our Recipe Collection!</h2> <!-- Section heading -->
+            <p>
+                Discover a world of flavor with our curated collection of delicious recipes. Whether you're looking for quick weeknight meals, decadent desserts, or classic comfort food, we have something for everyone. Explore our categories or check out our featured recipes below!
+            </p>
+        </section>
+
+        <!-- Section for featured recipes or categories -->
+        <section class="featured-recipes">
+             <h2>Featured Recipes</h2> <!-- Section heading -->
+
+             <!-- Article 1: Represents the first featured recipe preview -->
+             <article class="recipe-preview"> <!-- Use <article> for self-contained previews -->
+                 <h3><a href="#">Classic Chocolate Chip Cookies</a></h3> <!-- Recipe title (H3 under H2), linked -->
+                 <p>
+                     The ultimate chewy and delicious chocolate chip cookie recipe. A guaranteed crowd-pleaser!
+                     <!-- Image placeholder -->
+                 </p>
+                 <a href="#">View Recipe</a> <!-- Explicit link to recipe -->
+             </article>
+<!-- In index.html, inside the <section class="featured-recipes"> -->
+    <article class="recipe-preview">
+    <!-- Link into 'pages/recipes/' for the specific recipe -->
+    <h3><a href="pages/recipes/chocolate-cookies.html">Classic Chocolate Chip Cookies</a></h3>
+    <p>
+        The ultimate chewy and delicious chocolate chip cookie recipe. A guaranteed crowd-pleaser!
+    </p>
+    <!-- This link also points to the specific recipe page -->
+    <a href="pages/recipes/chocolate-cookies.html">View Recipe</a>
+    </article>
+    <article class="recipe-preview">
+    <!-- Link into 'pages/recipes/' for the specific recipe -->
+    <h3><a href="pages/recipes/spicy-pasta.html">Spicy Tomato Pasta</a></h3>
+    <p>
+        A quick and easy weeknight pasta dish with a spicy tomato sauce and fresh basil.
+    </p>
+    <!-- This link also points to the specific recipe page -->
+    <a href="pages/recipes/spicy-pasta.html">View Recipe</a>
+    </article>
+
+<!-- Add more following the same pattern -->
+
+             <!-- Add more <article> elements for other featured recipes as needed -->
+
+        </section>
+    </main>
+
+    <!-- Site Footer Section -->
+    <footer>
+        <!-- Paragraph containing copyright information -->
+        <p>&copy; 2024 Recipe Collection. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

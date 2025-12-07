@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Updated Title for the recipe page template -->
+    <title>Recipe Details - Recipe Collection</title>
+
+    <!-- Adjusted path to CSS: ../ goes up one level from 'pages' folder -->
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+    <!-- Site Header Section (Consistent across pages) -->
+    <header>
+        <h1>Recipe Collection</h1>
+        <!-- In pages/recipe.html -->
+         <nav>
+            <ul>
+        <!-- Link up one level to the root index.html -->
+        <li><a href="../index.html">Home</a></li>
+
+        <!-- Links to other category pages (within the same 'pages' folder) -->
+        <li><a href="appetizers.html">Appetizers</a></li>
+        <li><a href="main-courses.html">Main Courses</a></li>
+        <li><a href="desserts.html">Desserts</a></li>
+    </ul>
+</nav>
+    </header>
+
+    <!--  pages/recipe.html -->
+<main>
+    <!-- Recipe Title - Often spans above the columns -->
+    <h1>Delicious Chocolate Cake</h1>
+
+    <!-- Container for the two-column layout -->
+    <div class="recipe-layout-container">
+
+        <!-- Column 1: Image -->
+        <div class="recipe-image-column">
+            <img src="../images/recipes/chocolate-cake-main.jpg" alt="A slice of delicious chocolate cake">
+        </div>
+
+        <!-- Column 2: Text Details -->
+        <div class="recipe-details-column">
+            <p class="description">
+                This rich and moist chocolate cake is surprisingly easy to make and perfect for any celebration.
+            </p>
+
+            <h2>Ingredients</h2>
+            <ul>
+                <li>2 cups all-purpose flour</li>
+                <li>2 cups sugar</li>
+                <li>3/4 cup unsweetened cocoa powder</li>
+                <li>2 tsp baking soda</li>
+                <!-- ... more ingredients -->
+            </ul>
+
+            <h2>Instructions</h2>
+            <ol>
+                <li>Preheat oven to 350°F (175°C). Grease and flour two 9-inch round cake pans.</li>
+                <li>In a large bowl, stir together flour, sugar, cocoa, baking soda, baking powder, and salt.</li>
+                <li>Add eggs, milk, oil, and vanilla; beat on medium speed for 2 minutes. Stir in boiling water (batter will be thin).</li>
+                <!-- ... more instructions -->
+            </ol>
+        </div>
+
+    </div> <!-- end .recipe-layout-container -->
+</main>
+
+    <!-- Site Footer Section (Consistent across pages) -->
+    <footer>
+        <p>&copy; 2024 Recipe Collection. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

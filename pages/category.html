@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Category Page - Recipe Collection</title>
+    <link rel="stylesheet" href="../css/style.css"> <!-- Correct path from pages/ -->
+</head>
+<body>
+
+    <!-- Site Header Section -->
+    <header>
+        <h1>Recipe Collection</h1>
+        <!-- In pages/category.html -->
+    <nav>
+        <ul>
+        <!-- Link up one level to the root index.html -->
+        <li><a href="../index.html">Home</a></li>
+
+        <!-- Links to other category pages (within the same 'pages' folder) -->
+        <li><a href="appetizers.html">Appetizers</a></li>
+        <li><a href="main-courses.html">Main Courses</a></li>
+        <li><a href="desserts.html">Desserts</a></li>
+        </ul>
+    </nav>
+    </header>
+
+    <!-- Main Content Area for the Category Page -->
+    <main>
+        <!-- Section containing the category title and recipe list -->
+        <section class="category-listing">
+            <!-- Heading for the category - this would be dynamically changed in a real site -->
+            <h2>Category Name Placeholder</h2>
+
+            <!-- Container for the list of recipe previews -->
+            <div class="recipe-previews-container"> <!-- Optional div for styling/layout -->
+
+                <!-- Article 1: Preview for the first recipe in this category -->
+                <article class="recipe-preview">
+                    <!-- Use a real image path and descriptive alt text later -->
+                    <img src="../images/placeholder-recipe.jpg" alt="Placeholder image for Recipe One">
+                    <h3><a href="#">Recipe Title One</a></h3> <!-- Placeholder link -->
+                    <p>A short, enticing description of Recipe One goes here. It should give a hint of what the recipe is about.</p>
+                    <a href="#" class="view-recipe-link">View Recipe</a> <!-- Placeholder link -->
+                </article>
+
+                <!-- Article 2: Preview for the second recipe in this category -->
+                <article class="recipe-preview">
+                    <img src="../images/placeholder-recipe.jpg" alt="Placeholder image for Recipe Two">
+                    <h3><a href="#">Recipe Title Two</a></h3> <!-- Placeholder link -->
+                    <p>This is where the brief description for Recipe Two would appear, making the user want to learn more.</p>
+                    <a href="#" class="view-recipe-link">View Recipe</a> <!-- Placeholder link -->
+                </article>
+
+                <!-- Article 3: Preview for the third recipe in this category -->
+                <article class="recipe-preview">
+                    <img src="../images/placeholder-recipe.jpg" alt="Placeholder image for Recipe Three">
+                    <h3><a href="#">Recipe Title Three</a></h3> <!-- Placeholder link -->
+                    <p>Describe Recipe Three briefly here. Focus on appealing aspects like taste, ease, or ingredients.</p>
+                    <a href="#" class="view-recipe-link">View Recipe</a> <!-- Placeholder link -->
+                </article>
+
+                <!-- Add more <article class="recipe-preview"> elements as needed -->
+
+            </div> <!-- end .recipe-previews-container -->
+
+        </section> <!-- end .category-listing -->
+    </main>
+
+    <!-- Site Footer Section -->
+    <footer>
+        <p>&copy; 2024 Recipe Collection. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
